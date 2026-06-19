@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Game Compressor",
+    "filename": "game-compressor.elf",
+    "url": "https://github.com/juma-sayeh/PS5-Game-Compressor/releases/download/v1.0.1/game-compressor.elf",
+    "source": "https://github.com/juma-sayeh/PS5-Game-Compressor/releases",
+    "source_direct": "https://github.com/juma-sayeh/PS5-Game-Compressor/releases/download/v1.0.1/game-compressor.elf",
+    "asset_pattern": "game-compressor",
+    "description": "Game Compressor",
+    "last_update": "2026-06-18",
+    "version": "v1.0.1"
+  }
+]
